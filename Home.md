@@ -1,0 +1,1 @@
+You can find all the documentation of this project on this link : [Laravel Activity Logs documentation](https://docs-laravel-activity-logs.alexis-gousseau.com/).
